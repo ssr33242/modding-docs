@@ -1,9 +1,9 @@
 {
   "_comment": "Машинно-читаемый реестр версий. Обновляется скриптом scripts/refresh_versions.py (CI: .github/workflows/refresh-versions.yml). Проверено 2026-10-21.",
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-15",
   "minecraft": {
     "latest_release": "26.4",
-    "latest_snapshot": "26.4.1-rc-1",
+    "latest_snapshot": "26.4.1-rc-2",
     "recent_releases": [
       "26.3",
       "26.2",
@@ -232,24 +232,24 @@
     }
   ],
   "live_versions": {
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-15",
     "fabric_loader": "0.20.1",
     "fabric_loader_stable": "0.19.5",
     "fabric_api_latest": "0.169.4+26.4.1",
     "fabric_api_for_26_3": "0.164.0+26.3",
     "fabric_loom": "1.20.2",
     "yarn_latest": "1.21.11+build.6",
-    "neoforge": "26.4.0.31-beta",
+    "neoforge": "26.4.0.33-beta",
     "moddevgradle": "2.0.150",
-    "forge": "26.2-65.1.8",
+    "forge": "26.1.2-64.1.7",
     "forgegradle": "6.0.54",
     "quilt_loader": "0.30.2",
     "quilt_loader_beta": "0.31.0-beta.6",
-    "architectury_api": "23.1.2",
+    "architectury_api": "23.2.3",
     "paper": "26.4",
     "modmenu": "21.0.0 (26.3) / 22.0.0-alpha.2 (26.4-snapshot-3)",
     "minecraft_release": "26.4",
-    "minecraft_snapshot": "26.4.1-rc-1"
+    "minecraft_snapshot": "26.4.1-rc-2"
   },
   "sources": {
     "minecraft": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
