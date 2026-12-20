@@ -1,6 +1,6 @@
 {
   "_comment": "Машинно-читаемый реестр версий. Обновляется скриптом scripts/refresh_versions.py (CI: .github/workflows/refresh-versions.yml). Проверено 2026-10-21.",
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-20",
   "minecraft": {
     "latest_release": "26.4.1",
     "latest_snapshot": "26.4.1",
@@ -232,7 +232,7 @@
     }
   ],
   "live_versions": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-20",
     "fabric_loader": "0.20.1",
     "fabric_loader_stable": "0.19.5",
     "fabric_api_latest": "0.170.0+26.4.1",
@@ -244,8 +244,8 @@
     "forge": "1.20.1-47.4.32",
     "forgegradle": "6.0.54",
     "quilt_loader": "0.30.2",
-    "quilt_loader_beta": "0.31.0-beta.8",
-    "architectury_api": "23.2.3",
+    "quilt_loader_beta": "0.31.0-beta.9",
+    "architectury_api": "23.3.4",
     "paper": "26.4",
     "modmenu": "21.0.0 (26.3) / 22.0.0-alpha.2 (26.4-snapshot-3)",
     "minecraft_release": "26.4.1",
